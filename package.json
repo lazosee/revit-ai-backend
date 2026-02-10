@@ -9,7 +9,7 @@
   },
   "dependencies": {
     "@google/genai": "^1.29.1",
-    "next": "16.0.3"
+    "next": "16.0.10"
   },
   "devDependencies": {
     "@types/node": "^20",
